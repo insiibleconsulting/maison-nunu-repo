@@ -65,14 +65,15 @@ const year = new Date().getFullYear();
       {/*
         Build credit. The only outbound link on the site, so it carries the same
         rel as the WhatsApp CTAs — noopener stops the opened tab reaching back
-        through window.opener, noreferrer withholds the referrer header.
+        through window.opener. UTM tags attribute the visit in Insiible's GA4.
       */}
-      <span>Powered by{' '}
+      <span>Website by{' '}
       <a
         class="site-footer__credit"
-        href="https://insiibleconsulting.com/"
+        href="https://insiibleconsulting.com/?utm_source=maisonnunu.com&utm_medium=referral&utm_campaign=client_footer"
         target="_blank"
-        rel="noopener noreferrer">Insiible Consulting</a></span>
+        rel="noopener"
+        data-track="credit-insiible">Insiible Consulting</a></span>
     </div>
   </div>
 </footer>
