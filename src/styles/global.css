@@ -1765,13 +1765,17 @@ p {
   font-size: 0.78rem;
   color: var(--faint);
   /* Two ends of one rule rather than one run of text broken by bullets: the
-     copyright reads left, the build credit reads right, and the second "·"
-     that used to join them is no longer doing any work. Wraps to a stack
-     under 560px so neither end gets squeezed. */
+     copyright and Privacy share the first line; the build credit takes its
+     own centered line beneath (Insiible footer-credit standard). */
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
   gap: 0.4rem var(--s-4);
+}
+
+.site-footer__by {
+  flex-basis: 100%;
+  text-align: center;
 }
 
 /* The build credit is the only footer link carrying the accent colour.
